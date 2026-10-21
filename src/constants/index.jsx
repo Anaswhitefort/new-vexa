@@ -1,4 +1,5 @@
 import { SocialMediaProfiles } from "@/components/SocialMedia";
+import { shopifyUrl } from "@/lib/business";
 
 export const navigation = [
   {
@@ -22,7 +23,7 @@ export const navigation = [
     links: [
       { title: "About", href: "/about" },
       { title: "Process", href: "/process" },
-      { title: "Blog", href: "/blog" },
+      { title: "Shopify Services", href: shopifyUrl, external: true },
       { title: "Contact us", href: "/contact" },
     ],
   },

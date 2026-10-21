@@ -12,6 +12,7 @@ import clsx from "clsx";
 import Offices from "./Offices";
 import SocialMedia from "./SocialMedia";
 import Footer from "./Footer";
+import { shopifyUrl } from "@/lib/business";
 
 const Header = ({
   panelId,
@@ -78,15 +79,18 @@ const NavigationRow = ({ children }) => {
   );
 };
 
-const NavigationItem = ({ href, children }) => {
+const NavigationItem = ({ href, children, external = false }) => {
+  const Component = external ? "a" : Link;
+
   return (
-    <Link
+    <Component
       href={href}
+      {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       className="group relative isolate -mx-6 px-6 py-10 even:mt-px sm:mx-0 sm:px-0 sm:py-16 sm:odd:pr-16 sm:even:mt-0 sm:even:border-l sm:even:border-neutral-800 sm:even:pl-16"
     >
       {children}
       <span className="absolute inset-y-0 -z-10 w-screen opacity-0 transition group-odd:right-0 group-even:left-0 group-hover:opacity-100 group-hover:bg-black" />
-    </Link>
+    </Component>
   );
 };
 
@@ -95,16 +99,15 @@ const Navigation = () => {
     <nav className="mt-px font-display text-5xl font-medium tracking-tight text-white bg-site bg-site-grain">
       <NavigationRow>
         <NavigationItem href="/what-we-do">What we do</NavigationItem>
+        <NavigationItem href={shopifyUrl} external>Shopify Services</NavigationItem>
+      </NavigationRow>
+      <NavigationRow>
         <NavigationItem href="/process">Our Process</NavigationItem>
-      </NavigationRow>
-      <NavigationRow>
         <NavigationItem href="/work">Our Work</NavigationItem>
-        <NavigationItem href="/our-team">Our Team</NavigationItem>
       </NavigationRow>
       <NavigationRow>
-
+        <NavigationItem href="/our-team">Our Team</NavigationItem>
         <NavigationItem href="/about">About Us</NavigationItem>
-        <NavigationItem href="/blog">Blog</NavigationItem>
       </NavigationRow>
     </nav>
   );

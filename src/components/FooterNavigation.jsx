@@ -15,6 +15,7 @@ const FooterNavigation = () => {
                 <li key={`${item.title}-${index}`} className="mt-4">
                   <Link
                     href={link.href}
+                    {...(link.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                     className="transition hover:text-neutral-950"
                   >
                     {link.title}
