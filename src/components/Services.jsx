@@ -44,6 +44,18 @@ const Services = () => {
               our Shopify offering in detail. Both sites are operated by Vexa L.L.C.
               {" "}<ShopifyWebsiteLink />
             </ListItem>
+            <ListItem title="sellme for Perfume Retail">
+              Our own retail platform. sellme is the point of sale, ERP and online store
+              for perfume shops in the UAE. The till keeps selling when the internet drops,
+              counters, branches and the online store share one stock, and the VAT201
+              return is worked out from your posted documents. Fully in Arabic and English.
+              {" "}<a
+                href="https://sellme.vexa.ae/"
+                className="font-semibold underline underline-offset-4 hover:opacity-75"
+              >
+                Explore sellme at sellme.vexa.ae
+              </a>
+            </ListItem>
             <ListItem title="Performance Marketing">
               Data-driven growth. We deploy precision campaigns to generate qualified demand. Continuous optimization, transparent reporting, and strategies that scale.
             </ListItem>
