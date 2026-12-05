@@ -35,6 +35,8 @@ const Offices = ({ invert = false, ...props }) => {
           <br />
           <a href="https://shopify.vexa.ae/" target="_blank" rel="noopener noreferrer" className="hover:underline">Vexa Shopify Services — by Vexa L.L.C</a>
           <br />
+          <a href="https://sellme.vexa.ae/" target="_blank" rel="noopener noreferrer" className="hover:underline">sellme — POS &amp; ERP for perfume shops</a>
+          <br />
           <a href="https://emiratiman.com/" target="_blank" rel="noopener noreferrer" className="hover:underline">EmiratiMan AI</a>{" "}
           <span>(under development)</span>
 
